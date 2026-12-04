@@ -1,0 +1,13 @@
+*{
+    margin: 100;
+    padding: 0;
+    background-color: lightblue;
+}
+
+
+img{
+    position: relative;
+    left: 50%;
+    up:80%;
+}
+
